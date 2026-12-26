@@ -1,6 +1,6 @@
 # Current work: agentic-jade
 
-Status: `active`. The first version is merged (PR 5). Starting from the current settings is on branch `claude/project-thread-8s11jm`. Gate: G4, conditional.
+Status: `active`. Everything built so far is on `main`, including starting from the current settings. The project moved here from transformer-explainer on 2026-12-26. Gate: G4, conditional.
 
 Known gaps: no run with a real language model, no real simulator (the plant is invented), a simulation that hangs is not stopped, DLLs are untested.
 
