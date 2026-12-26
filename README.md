@@ -78,8 +78,8 @@ point per row.
 ## On your laptop, with an LLM key
 
 ```
-git clone https://github.com/kogantisasank831-ux/transformer-explainer.git
-cd transformer-explainer/agentic-jade
+git clone https://github.com/kogantisasank831-ux/agentic-jade.git
+cd agentic-jade
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -e ".[llm,claude]"

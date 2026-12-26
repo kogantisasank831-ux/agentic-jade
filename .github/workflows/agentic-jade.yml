@@ -3,10 +3,8 @@ name: agentic-jade
 on:
   workflow_dispatch:
   pull_request:
-    paths: ['agentic-jade/**', '.github/workflows/agentic-jade.yml']
   push:
     branches: ['main']
-    paths: ['agentic-jade/**', '.github/workflows/agentic-jade.yml']
 
 permissions:
   contents: read
@@ -18,9 +16,6 @@ jobs:
     strategy:
       matrix:
         python-version: ['3.11', '3.13']
-    defaults:
-      run:
-        working-directory: agentic-jade
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
